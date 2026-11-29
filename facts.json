@@ -2,8 +2,8 @@
   "dataset": "china-festival-calendar-facts",
   "homepage": "https://jiunotes.top/en/culture/",
   "license": "CC BY 4.0",
-  "checked_on": "2026-11-28",
-  "count": 102,
+  "checked_on": "2026-11-29",
+  "count": 113,
   "facts": [
     {
       "id": 1,
@@ -1025,6 +1025,127 @@
       "checked_on": "2026-11-28",
       "added_from": "db-backfill",
       "db_fact_id": 427
+    },
+    {
+      "id": 103,
+      "topic": "attraction",
+      "claim": "China's A-level tourist attractions employed 1.653 million people directly at the end of 2024.",
+      "figure": "1.653 million直接从业 A-level attraction employment",
+      "source_url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm",
+      "source_name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 460
+    },
+    {
+      "id": 104,
+      "topic": "attraction",
+      "claim": "China designated 7 national ski resort destinations in 2024, alongside 22 national-level tourist resorts.",
+      "figure": "22 resorts + 7 ski destinations new designations 2024",
+      "source_url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm",
+      "source_name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 461
+    },
+    {
+      "id": 105,
+      "topic": "attraction",
+      "claim": "China added 102 national-level night-time culture-and-tourism consumption clusters in 2024.",
+      "figure": "+102 night-time clusters new clusters 2024",
+      "source_url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm",
+      "source_name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 466
+    },
+    {
+      "id": 106,
+      "topic": "attraction",
+      "claim": "China named 42 pilot projects for immersive smart-tourism experience spaces in 2024.",
+      "figure": "42 pilot projects smart tourism pilots 2024",
+      "source_url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm",
+      "source_name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 467
+    },
+    {
+      "id": 107,
+      "topic": "attraction",
+      "claim": "Seven villages from China were selected among the UN Tourism \"Best Tourism Villages\" in 2024.",
+      "figure": "7 villages Best Tourism Villages 2024",
+      "source_url": "https://www.gov.cn/lianbo/bumen/202505/content_7044342.htm",
+      "source_name": "Ministry of Culture and Tourism — 2024 Statistical Bulletin on Culture and Tourism Development (via gov.cn)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 468
+    },
+    {
+      "id": 108,
+      "topic": "solar_term",
+      "claim": "Lidong falls between 7 and 8 November each year; it is the 19th of the 24 solar terms and marks the start of winter.",
+      "figure": "7-8 November; 19th term Lidong date",
+      "source_url": "https://www.cma.gov.cn/ztbd/2026zt/24jq/lidong/index.html",
+      "source_name": "China Meteorological Administration — 24 Solar Terms: Lidong (中国气象局二十四节气·立冬)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 473
+    },
+    {
+      "id": 109,
+      "topic": "solar_term",
+      "claim": "Meteorological winter begins when the 5-day moving average temperature stays below 10 degrees Celsius, with the first such day marking the start.",
+      "figure": "5-day average below 10 degrees C meteorological winter definition",
+      "source_url": "https://www.cma.gov.cn/ztbd/2026zt/24jq/lidong/index.html",
+      "source_name": "China Meteorological Administration — 24 Solar Terms: Lidong (中国气象局二十四节气·立冬)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 475
+    },
+    {
+      "id": 110,
+      "topic": "park",
+      "claim": "China plans 49 candidate national park areas as part of the world's largest national park system.",
+      "figure": "49 candidate areas national park planning",
+      "source_url": "https://www.forestry.gov.cn/c/www/slfh/682878.jhtml",
+      "source_name": "National Forestry and Grassland Administration — Building a protected-area system with national parks at its core (国家林业和草原局，via 中国绿色时报)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 479
+    },
+    {
+      "id": 111,
+      "topic": "park",
+      "claim": "China's five national parks cover 230,000 square kilometres and include nearly 30% of the country's key protected wild animals and plants.",
+      "figure": "230,000 sq km; ~30% key species 5 national parks coverage",
+      "source_url": "https://www.forestry.gov.cn/c/www/slfh/682878.jhtml",
+      "source_name": "National Forestry and Grassland Administration — Building a protected-area system with national parks at its core (国家林业和草原局，via 中国绿色时报)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 480
+    },
+    {
+      "id": 112,
+      "topic": "park",
+      "claim": "The five national parks hired nearly 50,000 local residents as ecological rangers.",
+      "figure": "~50,000 rangers ecological ranger jobs",
+      "source_url": "https://www.forestry.gov.cn/c/www/slfh/682878.jhtml",
+      "source_name": "National Forestry and Grassland Administration — Building a protected-area system with national parks at its core (国家林业和草原局，via 中国绿色时报)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 481
+    },
+    {
+      "id": 113,
+      "topic": "park",
+      "claim": "In Sanjiangyuan National Park grassland vegetation cover has increased by 8.6%, and populations of Tibetan antelope and goitered gazelle have grown substantially.",
+      "figure": "+8.6% vegetation cover Sanjiangyuan ecology",
+      "source_url": "https://www.forestry.gov.cn/c/www/slfh/682878.jhtml",
+      "source_name": "National Forestry and Grassland Administration — Building a protected-area system with national parks at its core (国家林业和草原局，via 中国绿色时报)",
+      "checked_on": "2026-11-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 482
     }
   ]
 }
