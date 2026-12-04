@@ -3,7 +3,7 @@
   "homepage": "https://jiunotes.top/en/culture/",
   "license": "CC BY 4.0",
   "checked_on": "2026-12-04",
-  "count": 140,
+  "count": 141,
   "facts": [
     {
       "id": 1,
@@ -1443,6 +1443,16 @@
       "checked_on": "2026-12-02",
       "added_from": "db-backfill",
       "db_fact_id": 744
+    },
+    {
+      "id": 141,
+      "topic": "culture_rules",
+      "claim": "人民网 · 民俗大不同：用手势比划7、8 福建与其他省不同（People’s Daily, 20 August 2013） Questions about Chinese number hand signs What are the Chinese hand signs for numbers 1 to 10?",
+      "figure": "7",
+      "source_url": "http://edu.people.com.cn/n/2013/0820/c1053-22628161.html",
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
+      "added_from": "article-sync"
     }
   ]
 }
